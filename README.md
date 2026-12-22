@@ -8,4 +8,10 @@ Plain HTML and CSS, no build step. Preview locally:
 python3 -m http.server 4173
 ```
 
+Check the links and translations:
+
+```sh
+python3 -m unittest discover -s tests
+```
+
 Each page lives at `<language>/privacy/` or `<language>/support/`.
